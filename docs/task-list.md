@@ -1,2 +1,4 @@
-# UTBT-3 vazifalari
-- Administrator yangi talabani qo'shadi
+# UTBT-3: talabani qo'shish.
+
+* Administrator yangi talabani qo'shadi
+
