@@ -2,3 +2,4 @@
 
 * Administrator yangi talabani qo'shadi
 
+Test 1 
