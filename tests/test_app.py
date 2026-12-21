@@ -4,8 +4,7 @@ def test_valid_grade_zero():
     assert valid_grade(0) is True
 
 def test_valid_grade_hundred():
-    # Ataylab xato: 100 to'g'ri baho, lekin False deb yozdik
-    assert valid_grade(100) is False
+    assert valid_grade(100) is True
 
 def test_valid_grade_negative():
     assert valid_grade(-1) is False
